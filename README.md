@@ -25,7 +25,7 @@ Este repositório reúne exercícios, desafios e pequenos projetos desenvolvidos
 
 ### Projetos de estudo
 
-* [Cadastro de Usuários com Spring Boot](CadastroUsuariosSpring/README.md): protótipo exploratório para praticar criação de APIs REST, Spring Boot, JPA e PostgreSQL.
+* [Cadastro de Usuários com Spring Boot](https://github.com/Andrebottari/SimpleProjectjavaSpring): protótipo exploratório para praticar criação de APIs REST, Spring Boot, JPA e PostgreSQL.
 
 ### Projetos concluídos
 
